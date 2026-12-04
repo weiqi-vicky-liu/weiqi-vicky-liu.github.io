@@ -1,0 +1,242 @@
+/* ==========================================================
+   Custom look for Weiqi (Vicky) Liu's site.
+   Loaded after the theme's main.css, so these rules win.
+   Change the colours here to restyle the whole site.
+   ========================================================== */
+
+:root {
+  --accent: #1f3b6e;        /* deep navy: links, buttons, tags */
+  --accent-soft: #eef2f8;   /* light navy tint: tag backgrounds */
+  --text: #1c1c1c;
+  --muted: #5f6368;
+  --rule: #e3e5e8;
+  --font-body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-ui: "Jost", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* ---------- Base ---------- */
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+  color: var(--text);
+}
+
+a,
+a:visited {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-ui);
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ---------- Header ---------- */
+.site-header__title,
+.site-header__title:visited,
+.site-header__title:hover {
+  font-family: var(--font-ui);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.site-nav__link,
+.site-nav__link:visited {
+  font-family: var(--font-ui);
+  font-size: 15px;
+  color: #333;
+}
+
+.site-nav__link:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+/* ---------- Home page ---------- */
+.home__profile-image {
+  width: 220px;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(20, 30, 60, 0.12);
+}
+
+.intro {
+  margin-bottom: 8px;
+}
+
+.intro__name {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.intro__role {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.intro__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn,
+.btn:visited {
+  display: inline-block;
+  padding: 5px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  transition: background 0.15s, color 0.15s;
+}
+
+.btn:hover {
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+}
+
+/* Small uppercase section labels (About, Education, ...) */
+.home h3 {
+  clear: none;
+  margin-top: 34px;
+  margin-bottom: 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  overflow: hidden; /* keep the line from running under the photo */
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags span {
+  padding: 3px 13px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--accent);
+}
+
+.plain-list {
+  list-style: none;
+  margin-left: 0;
+}
+
+.plain-list li {
+  margin-bottom: 6px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* ---------- Research & Teaching pages ---------- */
+.page-heading {
+  font-family: var(--font-ui);
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.work__section-heading {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule) !important;
+  padding-bottom: 6px !important;
+  margin-bottom: 6px !important;
+}
+
+.work--editorial .work__item {
+  margin-bottom: 26px;
+  padding-top: 18px;
+}
+
+.work--editorial .work__item::before {
+  top: 18px;
+  width: 28px;
+  height: 2px;
+  background: var(--accent);
+}
+
+.work--editorial .work__meta {
+  padding-top: 14px;
+}
+
+.work__title {
+  font-family: var(--font-ui);
+  font-size: 19px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.work--editorial .work__subtitle,
+.work__subtitle {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.work__description {
+  font-size: 15.5px;
+}
+
+.work__description p {
+  margin-bottom: 10px;
+}
+
+.work__intro h3 {
+  margin-top: 28px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.work__intro h3:first-child {
+  margin-top: 0;
+}
+
+/* ---------- Footer ---------- */
+.site-footer__heading {
+  font-family: var(--font-ui);
+  letter-spacing: 0.14em;
+}
+
+.site-footer__column {
+  font-family: var(--font-ui);
+  font-size: 13px;
+}
