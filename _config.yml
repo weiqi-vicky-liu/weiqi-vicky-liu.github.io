@@ -1,54 +1,40 @@
 # For technical reasons, this file is *NOT* reloaded automatically when you use
 # 'bundle exec jekyll serve'. If you change this file, please restart the server process.
 
-title: Bay Jekyll Theme
-description: Bay is a minimal Jekyll Theme.
-baseurl: "/bay"
-url: "https://eliottvincent.github.io"
+title: Weiqi (Vicky) Liu
+description: Ph.D. Candidate in Accounting, School of Accountancy, Singapore Management University.
+baseurl: ""
+url: "https://weiqi-liu-smu.github.io"
 og_image: /assets/img/profile-pic.jpg
-google_analytics: "UA-121636368-3"
+
+# Link to your CV (used by the "CV" menu item and the home page).
+# When you upload a new CV, paste its new link here.
+cv_link: "https://www.dropbox.com/scl/fi/1pjpc1ykvjb7ic5f2vimq/CV_WeiqiLIU_29Oct2026.pdf?rlkey=2057oe2se3b2q4a92mknd0cb8&st=td4gtuz9&dl=0"
 
 header:
   pages:
     - name: Home
       slug: /
-    - name: Work (Timeline)
-      slug: /work/
-    - name: Work (Editorial)
-      slug: /work-editorial/
-    - name: Collection
-      slug: /collection/
-    - name: Blog
+    - name: Research
+      slug: /research/
+    - name: Teaching
+      slug: /teaching/
+    - name: CV
+      use_cv_link: true
 
 footer:
   show_powered_by: true
   contact:
     - type: email
       name: Email
-      value: yourmail@domain.com
-    - type: wechat
-      value: YourWeChatUsername
-      link: "#"
+      value: wqliu.2022@phdacc.smu.edu.sg
+      # The theme's email hiding only works for short domains like gmail.com,
+      # so it is turned off here to keep the .edu.sg address working.
+      cloak: false
   follow:
-    - type: twitter
-      name: Twitter
-      link: http://twitter.com/YourTwitterUsername
-      username: "@YourTwitterUsername"
-    - type: facebook
-      name: Facebook
-      link: http://facebook.com/YourFacebookUsername
     - type: linkedin
       name: LinkedIn
-      link: http://linkedin.com/in/YourLinkedInUsername
-    - type: github
-      name: GitHub
-      link: http://github.com/YourGitHubUsername
-    - type: dribbble
-      name: Dribbble
-      link: https://dribbble.com/YourDribbbleUsername
-    - type: rss
-      name: RSS
-      link: /feed.xml
+      link: https://www.linkedin.com/in/weiqi-liu-vicky66657/
 
 # Build settings
 markdown: kramdown
@@ -69,6 +55,19 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  # Demo pages from the original theme (not shown on your site).
+  # You can delete these files from GitHub later; it is optional.
+  - work.md
+  - work-editorial.md
+  - work/
+  - collection.md
+  - blog.md
+  - _posts/
+  - README.md
+  - CHANGELOG.md
+  - LICENSE.md
+  - screenshot.png
+  - bay_jekyll_theme.gemspec
 
 # Used for defeating caching
 version: 1
