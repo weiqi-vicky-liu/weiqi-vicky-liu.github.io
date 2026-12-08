@@ -18,6 +18,5 @@ variant: editorial
 
 - Financial Accounting
 - Management Accounting
-- Corporate Reporting and Financial Statement Analysis
-- Applied Statistics and Data Analytics
+- Business Data Analytics
 - Research Design
