@@ -12,7 +12,7 @@ sections:
         description: |-
           This paper studies how restricting forced arbitration under the Ending Forced Arbitration of Sexual Assault and Sexual Harassment Act (EFAA) affects employee satisfaction, workplace misconduct, social ESG performance, and employee turnover.
 
-          **Presentations:** SOA-SMU Brownbag; HKAAA Rookie Camp; Singapore Accounting Symposium 2026 (poster); Monash Accounting PhD Colloquium 2026 (scheduled)
+          **Presentations:** SOA-SMU Brownbag; HKAAA Rookie Camp; Singapore Accounting Symposium 2026 (poster); Monash Accounting PhD Colloquium 2026
 
       - title: "Frivolous or Meritorious Lawsuits? Judicial Efficiency and Corporate Disclosure"
         subtitle: with Bingxu Fang, Sterling Huang, and Sugata Roychowdhury
