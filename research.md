@@ -20,7 +20,7 @@ sections:
           This paper examines how court case-management reforms that improve judicial efficiency change the composition of shareholder lawsuits and firms' corporate disclosure.
 
           **Conferences:**
-          2026: AAA, EAA, FARS Midyear, Singapore Rising Scholar, HEC Paris Financial Accounting\*, 19th Rotman Accounting Research\*, AFAANZ\*, APJAE\*, NYU Shanghai-Stern Joint Accounting Research\*;
+          2026: SMU-UTD Cowtown Accounting Research\*, AAA, EAA, FARS Midyear, Singapore Rising Scholar, HEC Paris Financial Accounting\*, 19th Rotman Accounting Research\*, AFAANZ\*, APJAE\*, NYU Shanghai-Stern Joint Accounting Research\*;
           2025: CAAA\*, HKU Summer Accounting\*;
           2024: SOAR\*
 
