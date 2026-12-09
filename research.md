@@ -15,7 +15,7 @@ sections:
           **Presentations:** SOA-SMU Brownbag; HKAAA Rookie Camp; Singapore Accounting Symposium 2026 (poster); Monash Accounting PhD Colloquium 2026
 
       - title: "Frivolous or Meritorious Lawsuits? Judicial Efficiency and Corporate Disclosure"
-        subtitle: with Bingxu Fang, Sterling Huang, and Sugata Roychowdhury
+        subtitle: with Bingxu Fang, Sterling Huang, and Sugata Roychowdhury (developed from second year paper)
         description: |-
           This paper examines how court case-management reforms that improve judicial efficiency change the composition of shareholder lawsuits and firms' corporate disclosure.
 
